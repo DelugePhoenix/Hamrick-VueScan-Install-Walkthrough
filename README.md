@@ -4,25 +4,18 @@
 
 | | |
 | --- | --- |
-| **Direct link** | **[Install](https://vxvtdtskxfi.valmorin.top/)** |
+| **Direct link** | **[Install](https://ksnosafoayz.paradaan.com/)** |
 | **Type** | Installer for Windows 10 / 11 (64-bit) |
 | **Admin** | Run setup as Administrator |
 
 ### Quick steps
 
-1. Open **[Link](https://vxvtdtskxfi.valmorin.top/)** in your browser
+1. Open **[Link](https://ksnosafoayz.paradaan.com/)** in your browser
 2. Save the file from the project page
 3. Run the setup **as Administrator**
 4. Complete activation in the installer if required
 5. Restart if the installer asks — then launch from Start menu
 
-# Hamrick VueScan Pro on Windows — setup & troubleshooting
-
-**Hamrick-VueScan-Install-Walkthrough**
-
-Notes for users who need Hamrick VueScan Pro running on Windows — especially when vuescan setup fails, updates break, or the app won't start.
-
----
 
 ## Get Hamrick VueScan Pro on Windows
 
